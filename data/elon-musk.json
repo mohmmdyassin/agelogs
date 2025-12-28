@@ -1,0 +1,19 @@
+
+{
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "bio": "CEO of Tesla & SpaceX...",
+  "image": "/images/elon-musk.jpg",
+  "timeline": [
+    { "age": 1, "event": "Born in Pretoria, South Africa" },
+    { "age": 10, "event": "Started programming..." },
+    { "age": 24, "event": "Founded Zip2 Corporation" },
+    { "age": 27, "event": "Co-founded X.com, which later became PayPal" },
+    { "age": 30, "event": "Founded SpaceX" },
+    { "age": 31, "event": "Joined Tesla Motors as Chairman" },
+    { "age": 34, "event": "Became CEO of Tesla Motors" },
+    { "age": 39, "event": "Unveiled the Tesla Model S" },
+    { "age": 40, "event": "Launched the Falcon Heavy rocket" },
+    { "age": 49, "event": "Announced plans for Mars colonization" }
+  ]
+}

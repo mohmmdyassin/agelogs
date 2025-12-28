@@ -1,0 +1,17 @@
+
+  {
+    "slug": "jeff-bezos",
+    "name": "Jeff Bezos",
+    "bio": "Founder of Amazon, transformed global commerce and cloud computing",
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=bezos",
+    "timeline": [
+      { "age": 0, "event": "Born in Albuquerque, New Mexico" },
+      { "age": 16, "event": "Worked at McDonald's during high school" },
+      { "age": 30, "event": "Founded Amazon as an online bookstore" },
+      { "age": 33, "event": "Amazon went public (IPO)" },
+      { "age": 36, "event": "Expanded Amazon beyond books into everything retail" },
+      { "age": 40, "event": "Founded Blue Origin, a private space company" },
+      { "age": 50, "event": "Amazon Web Services became a major profit engine" },
+      { "age": 57, "event": "Stepped down as Amazon CEO" }
+    ]
+  }

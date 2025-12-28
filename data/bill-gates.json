@@ -1,0 +1,18 @@
+
+  {
+    "slug": "bill-gates",
+    "name": "Bill Gates",
+    "bio": "Co-founder of Microsoft, pioneer of the personal computer revolution",
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=gates",
+    "timeline": [
+      { "age": 0, "event": "Born in Seattle, Washington" },
+      { "age": 13, "event": "Wrote his first computer program" },
+      { "age": 20, "event": "Dropped out of Harvard to start Microsoft" },
+      { "age": 26, "event": "Microsoft released MS-DOS" },
+      { "age": 31, "event": "Launched Windows" },
+      { "age": 39, "event": "Became the richest person in the world" },
+      { "age": 44, "event": "Founded the Bill & Melinda Gates Foundation" },
+      { "age": 64, "event": "Left Microsoft board to focus on philanthropy" }
+    ]
+  }
+

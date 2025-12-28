@@ -1,0 +1,17 @@
+
+  {
+    "slug": "steve-jobs",
+    "name": "Steve Jobs",
+    "bio": "Co-founder of Apple, reshaped personal computing, music, and smartphones",
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=jobs",
+    "timeline": [
+      { "age": 0, "event": "Born in San Francisco, California" },
+      { "age": 12, "event": "Met Steve Wozniak through a mutual friend" },
+      { "age": 21, "event": "Co-founded Apple Computer with Steve Wozniak" },
+      { "age": 22, "event": "Released Apple II, one of the first mass-market PCs" },
+      { "age": 30, "event": "Forced out of Apple after internal power struggle" },
+      { "age": 31, "event": "Founded NeXT and acquired Pixar" },
+      { "age": 42, "event": "Returned to Apple as CEO" },
+      { "age": 52, "event": "Introduced the iPhone, redefining mobile computing" }
+    ]
+  }
